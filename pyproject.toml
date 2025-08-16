@@ -1,0 +1,16 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "binance>=0.3.61",
+    "ccxt>=4.4.99",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "python-binance>=1.0.29",
+    "requests>=2.32.4",
+    "ta>=0.11.0",
+    "websocket>=0.2.1",
+]
